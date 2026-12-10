@@ -50,7 +50,7 @@
     .course h3 { margin:9px 0; }
     .course p { color:#718096; }
     .price { font-weight:800; color:#0875df; }
-    .footer { background:#082f55; color:white; padding:28px 5%; text-align:center; margin-top:25px; }
+    .footer { background:#082f55; color:white; padding:28px 5%; text-align:center; margin-top:25px; line-height:1.7; }
     @media(max-width:850px) {
       .navbar { justify-content:center; }
       .navlinks { justify-content:center; gap:14px; }
@@ -75,7 +75,7 @@
 <div class="site">
   <header class="navbar">
     <a class="brand" href="#">🎓 JobPrep</a>
-    <nav class="navlinks">
+    <nav class="navlinks" aria-label="প্রধান নেভিগেশন">
       <a href="#">হোম</a>
       <a href="#subjects">বিষয়সমূহ</a>
       <a href="#courses">কোর্স</a>
@@ -87,7 +87,6 @@
       <button class="btn btn-blue" id="registerBtn">রেজিস্ট্রেশন</button>
     </div>
   </header>
-
   <main>
     <section class="hero">
       <div class="hero-content">
@@ -100,7 +99,6 @@
         </div>
       </div>
     </section>
-
     <section class="section" id="subjects">
       <div class="section-heading">
         <h2>তোমার প্রস্তুতি শুরু হোক এখান থেকে</h2>
@@ -113,14 +111,12 @@
         <a class="subject" href="#courses"><div class="subject-icon">◎</div><h3>সাধারণ জ্ঞান</h3><p>বাংলাদেশ, আন্তর্জাতিক ও সাম্প্রতিক বিষয়</p><span class="tag">শেখা শুরু করো →</span></a>
       </div>
     </section>
-
     <section class="features" id="features">
       <div class="feature"><strong>📚 নিয়মিত পড়াশোনা</strong><span>গোছানো শেখার পরিবেশ</span></div>
       <div class="feature"><strong>✍️ অনুশীলন</strong><span>নিজেকে যাচাই করার সুযোগ</span></div>
       <div class="feature"><strong>📊 অগ্রগতি</strong><span>নিজের প্রস্তুতি ট্র্যাক করো</span></div>
       <div class="feature"><strong>🎯 লক্ষ্যভিত্তিক</strong><span>পরীক্ষার জন্য প্রস্তুত হও</span></div>
     </section>
-
     <section class="section" id="courses">
       <div class="section-heading">
         <h2>জনপ্রিয় প্রস্তুতি কোর্স</h2>
@@ -132,7 +128,6 @@
         <article class="course"><small>PREMIUM</small><h3>পূর্ণাঙ্গ মডেল টেস্ট</h3><p>পরীক্ষার প্রস্তুতি যাচাইয়ের জন্য বিশেষ অনুশীলন।</p><div class="price">প্রিমিয়াম</div></article>
       </div>
     </section>
-
     <section class="section" id="about">
       <div class="section-heading">
         <h2>JobPrep সম্পর্কে</h2>
@@ -140,7 +135,6 @@
       </div>
     </section>
   </main>
-
   <footer class="footer">© 2027 JobPrep | তোমার প্রস্তুতি, তোমার সাফল্য।</footer>
 </div>
 <script src="js/script.js"></script>
