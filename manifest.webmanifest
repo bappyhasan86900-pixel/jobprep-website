@@ -1,0 +1,17 @@
+{
+  "name": "JobPrep - চাকরির প্রস্তুতি",
+  "short_name": "JobPrep",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f9fc",
+  "theme_color": "#0b3155",
+  "description": "বাংলা, ইংরেজি, গণিত ও সাধারণ জ্ঞানের চাকরির প্রস্তুতি",
+  "icons": [
+    {
+      "src": "images/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
