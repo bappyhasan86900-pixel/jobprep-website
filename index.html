@@ -3,45 +3,150 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0b3155">
-  <meta name="description" content="JobPrep — বাংলা, ইংরেজি, গণিত ও সাধারণ জ্ঞানের চাকরির প্রস্তুতি।">
-  <title>JobPrep — প্রস্তুতি হোক সহজ</title>
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" href="images/app-icon.svg" type="image/svg+xml">
+  <meta name="description" content="JobPrep - সরকারি চাকরির প্রস্তুতির সম্পূর্ণ প্ল্যাটফর্ম">
+  <title>JobPrep | স্মার্ট চাকরি প্রস্তুতি</title>
   <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin:0; background:#f5f8fc; color:#172b45; font-family:'Hind Siliguri',sans-serif; }
+    a { text-decoration:none; color:inherit; }
+    .site { max-width:1250px; margin:auto; background:white; min-height:100vh; }
+    .navbar { min-height:76px; padding:12px 5%; display:flex; align-items:center; justify-content:space-between; gap:20px; border-bottom:1px solid #e8edf4; flex-wrap:wrap; }
+    .brand { font-size:27px; font-weight:800; color:#0b3762; }
+    .navlinks { display:flex; gap:22px; flex-wrap:wrap; font-weight:600; font-size:15px; }
+    .navlinks a:hover { color:#0875df; }
+    .actions { display:flex; gap:9px; align-items:center; }
+    .btn { display:inline-block; padding:10px 19px; border-radius:9px; font:600 15px 'Hind Siliguri',sans-serif; cursor:pointer; border:0; }
+    .btn-light { background:#f0f4f9; color:#25415f; }
+    .btn-blue { background:#0875df; color:white; }
+    .hero { margin:22px 3%; padding:55px 6%; min-height:340px; border-radius:20px; color:white; background:linear-gradient(115deg,#062b50,#07518a 65%,#0875bd); display:flex; align-items:center; }
+    .hero-content { max-width:650px; }
+    .eyebrow { color:#ffd45a; font-weight:700; letter-spacing:1px; }
+    .hero h1 { font-size:clamp(34px,5vw,55px); line-height:1.25; margin:12px 0; }
+    .hero h1 span { color:#ffd34f; }
+    .hero p { font-size:17px; line-height:1.9; color:#e2edf8; }
+    .hero-buttons { display:flex; gap:12px; flex-wrap:wrap; margin-top:25px; }
+    .btn-yellow { background:#ffca3a; color:#17304d; }
+    .btn-outline { border:1px solid #ffffff80; color:white; }
+    .section { padding:35px 5%; }
+    .section-heading { text-align:center; margin-bottom:25px; }
+    .section-heading h2 { font-size:30px; margin:0 0 7px; color:#12385f; }
+    .section-heading p { color:#68788c; margin:0; }
+    .subjects { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; }
+    .subject { padding:25px 18px; border:1px solid #e8edf5; border-radius:15px; background:white; transition:.2s; box-shadow:0 5px 20px #193b6010; }
+    .subject:hover { transform:translateY(-5px); box-shadow:0 12px 28px #193b6020; }
+    .subject-icon { width:53px; height:53px; display:grid; place-items:center; border-radius:14px; font-size:25px; font-weight:800; margin-bottom:14px; background:#e8f2ff; color:#0875df; }
+    .subject h3 { margin:0 0 5px; font-size:21px; }
+    .subject p { color:#718096; margin:0; font-size:14px; }
+    .tag { display:inline-block; margin-top:15px; color:#0875df; font-weight:700; font-size:14px; }
+    .features { margin:10px 5% 35px; padding:24px; background:#f0f6fd; border-radius:15px; display:grid; grid-template-columns:repeat(4,1fr); gap:15px; text-align:center; }
+    .feature strong { display:block; color:#12385f; font-size:18px; }
+    .feature span { color:#718096; font-size:14px; }
+    .course-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+    .course { border:1px solid #e8edf5; border-radius:14px; padding:22px; }
+    .course small { color:#0875df; font-weight:700; }
+    .course h3 { margin:9px 0; }
+    .course p { color:#718096; }
+    .price { font-weight:800; color:#0875df; }
+    .footer { background:#082f55; color:white; padding:28px 5%; text-align:center; margin-top:25px; }
+    @media(max-width:850px) {
+      .navbar { justify-content:center; }
+      .navlinks { justify-content:center; gap:14px; }
+      .subjects { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .features { grid-template-columns:repeat(2,1fr); }
+      .course-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    }
+    @media(max-width:520px) {
+      .navbar { padding:15px; }
+      .navlinks { gap:12px; font-size:13px; }
+      .actions { width:100%; justify-content:center; }
+      .hero { margin:12px; padding:35px 23px; min-height:300px; }
+      .hero p { font-size:15px; }
+      .section { padding:25px 16px; }
+      .subjects,.course-grid { grid-template-columns:1fr; }
+      .features { margin:10px 16px 25px; padding:18px 10px; }
+      .section-heading h2 { font-size:25px; }
+    }
+  </style>
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="#home" aria-label="JobPrep Home"><span class="cap">🎓</span><b>JobPrep</b></a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="মেনু খুলুন">☰</button>
-    <nav class="nav-links" id="main-nav">
-      <a class="active" href="#home">হোম</a><a href="#subjects">কোর্স</a>
-      <a href="#subjects">প্র্যাকটিস</a><a href="#features">নোটিশ</a>
-      <a href="#features">মক টেস্ট</a><a href="#features">ব্লগ</a><a href="#features">আমাদের</a>
+<div class="site">
+  <header class="navbar">
+    <a class="brand" href="#">🎓 JobPrep</a>
+    <nav class="navlinks">
+      <a href="#">হোম</a>
+      <a href="#subjects">বিষয়সমূহ</a>
+      <a href="#courses">কোর্স</a>
+      <a href="#features">সুবিধা</a>
+      <a href="#about">আমাদের সম্পর্কে</a>
     </nav>
-    <div class="nav-actions">
-      <button class="search" aria-label="সার্চ">⌕</button>
-      <a class="login" href="#login">লগইন</a><a class="register" href="#register">রেজিস্টার</a>
+    <div class="actions">
+      <button class="btn btn-light" id="loginBtn">লগইন</button>
+      <button class="btn btn-blue" id="registerBtn">রেজিস্ট্রেশন</button>
     </div>
   </header>
 
-  <main id="home">
+  <main>
     <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">YOUR CAREER STARTS HERE</p>
-        <h1>স্বপ্নের সরকারি চাকরি<br>এখন <span>আরও কাছে</span></h1>
-        <p>একটি প্ল্যাটফর্মে সকল প্রস্তুতি — গণিত, বাংলা, ইংরেজি ও সাধারণ জ্ঞান।<br class="desktop-only"> স্মার্ট পড়াশোনা, নিয়মিত অনুশীলন।</p>
+      <div class="hero-content">
+        <div class="eyebrow">YOUR SMART JOB PREPARATION PARTNER</div>
+        <h1>স্বপ্নের সরকারি চাকরি<br><span>এখন আরও কাছে!</span></h1>
+        <p>গণিত, বাংলা, ইংরেজি ও সাধারণ জ্ঞান—সব প্রস্তুতি একটি প্ল্যাটফর্মে। নিয়মিত অনুশীলন করো, নিজের দক্ষতা যাচাই করো, এগিয়ে যাও লক্ষ্যের দিকে।</p>
         <div class="hero-buttons">
-          <a class="start-btn" href="#subjects">এখনই শুরু করো <span>➜</span></a>
-          <a class="video-btn" href="#features"><span class="play">▶</span> ভিডিও দেখুন</a>
+          <a class="btn btn-yellow" href="#subjects">এখনই শুরু করো →</a>
+          <a class="btn btn-outline" href="#courses">কোর্স দেখো</a>
         </div>
       </div>
     </section>
 
-    <section class="subjects" id="subjects" aria-label="বিষয়সমূহ">
-      <a class="subject math" href="#features"><span class="icon-box">▦</span><h2>গণিত</h2><p>সূত্র, শর্টকাট, অনুশীলন</p></a>
-      <a class="subject bangla" href="#features"><span class="icon-box">▣</span><h2>বাংলা</h2><p>ব্যাকরণ, সাহিত্য, রচনা</p></a>
-      <a class="subject english" href="#features"><span class="icon-box">Aa</span><h2>ইংরেজি</h2><p>Grammar, Vocabulary,<br>Comprehension</p></a>
+    <section class="section" id="subjects">
+      <div class="section-heading">
+        <h2>তোমার প্রস্তুতি শুরু হোক এখান থেকে</h2>
+        <p>চাকরির পরীক্ষার গুরুত্বপূর্ণ চারটি বিষয় এক জায়গায়</p>
+      </div>
+      <div class="subjects">
+        <a class="subject" href="#courses"><div class="subject-icon">∑</div><h3>গণিত</h3><p>পাটিগণিত, বীজগণিত, জ্যামিতি ও শর্টকাট</p><span class="tag">শেখা শুরু করো →</span></a>
+        <a class="subject" href="#courses"><div class="subject-icon">অ</div><h3>বাংলা</h3><p>ব্যাকরণ, সাহিত্য, বানান ও লিখিত প্রস্তুতি</p><span class="tag">শেখা শুরু করো →</span></a>
+        <a class="subject" href="#courses"><div class="subject-icon">Aa</div><h3>ইংরেজি</h3><p>Grammar, Vocabulary ও Comprehension</p><span class="tag">শেখা শুরু করো →</span></a>
+        <a class="subject" href="#courses"><div class="subject-icon">◎</div><h3>সাধারণ জ্ঞান</h3><p>বাংলাদেশ, আন্তর্জাতিক ও সাম্প্রতিক বিষয়</p><span class="tag">শেখা শুরু করো →</span></a>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <div class="feature"><strong>📚 নিয়মিত পড়াশোনা</strong><span>গোছানো শেখার পরিবেশ</span></div>
+      <div class="feature"><strong>✍️ অনুশীলন</strong><span>নিজেকে যাচাই করার সুযোগ</span></div>
+      <div class="feature"><strong>📊 অগ্রগতি</strong><span>নিজের প্রস্তুতি ট্র্যাক করো</span></div>
+      <div class="feature"><strong>🎯 লক্ষ্যভিত্তিক</strong><span>পরীক্ষার জন্য প্রস্তুত হও</span></div>
+    </section>
+
+    <section class="section" id="courses">
+      <div class="section-heading">
+        <h2>জনপ্রিয় প্রস্তুতি কোর্স</h2>
+        <p>নিজের প্রয়োজন অনুযায়ী শেখা শুরু করো</p>
+      </div>
+      <div class="course-grid">
+        <article class="course"><small>FREE COURSE</small><h3>বিসিএস প্রিলিমিনারি প্রস্তুতি</h3><p>বিষয়ভিত্তিক প্রাথমিক প্রস্তুতি ও অনুশীলন।</p><div class="price">ফ্রি</div></article>
+        <article class="course"><small>FREE COURSE</small><h3>ইংরেজি Grammar</h3><p>গুরুত্বপূর্ণ Grammar rules ও উদাহরণ।</p><div class="price">ফ্রি</div></article>
+        <article class="course"><small>PREMIUM</small><h3>পূর্ণাঙ্গ মডেল টেস্ট</h3><p>পরীক্ষার প্রস্তুতি যাচাইয়ের জন্য বিশেষ অনুশীলন।</p><div class="price">প্রিমিয়াম</div></article>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading">
+        <h2>JobPrep সম্পর্কে</h2>
+        <p>চাকরিপ্রার্থীদের জন্য সহজ, গোছানো ও কার্যকর প্রস্তুতির একটি উদ্যোগ।</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© 2026 JobPrep | তোমার প্রস্তুতি, তোমার সাফল্য।</footer>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
+box">Aa</span><h2>ইংরেজি</h2><p>Grammar, Vocabulary,<br>Comprehension</p></a>
       <a class="subject gk" href="#features"><span class="icon-box">◎</span><h2>সাধারণ জ্ঞান</h2><p>বাংলাদেশ, আন্তর্জাতিক, সাম্প্রতিক</p></a>
     </section>
 
